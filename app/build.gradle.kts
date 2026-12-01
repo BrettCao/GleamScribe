@@ -2,7 +2,7 @@ plugins { id("com.android.application"); id("org.jetbrains.kotlin.android") }
 android {
     namespace = "com.tianshu.miaoji"
     compileSdk = 35
-    defaultConfig { applicationId = "com.tianshu.miaoji"; minSdk = 26; targetSdk = 35; versionCode = 1; versionName = "0.1.0"; testInstrumentationRunner = "com.tianshu.miaoji.SelfTestRunner" }
+    defaultConfig { applicationId = "com.tianshu.miaoji"; minSdk = 26; targetSdk = 35; versionCode = 2; versionName = "1.0"; testInstrumentationRunner = "com.tianshu.miaoji.SelfTestRunner" }
     buildFeatures { compose = true }
     composeOptions { kotlinCompilerExtensionVersion = "1.5.15" }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
