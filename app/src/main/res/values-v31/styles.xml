@@ -1,0 +1,1 @@
+<resources><style name="LaunchTheme" parent="AppTheme"><item name="android:windowSplashScreenBackground">@color/brand_background</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/launcher_art</item><item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item></style></resources>
